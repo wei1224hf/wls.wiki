@@ -1,5 +1,4 @@
 Welcome to the wls wiki!
-![](https://github.com/wei1224hf/wls/assets/178312/905f3e5e-66ed-4007-9f2d-770f3a7ff0ae)
 
 adfadfasdf
 ![image](https://github.com/wei1224hf/wls/assets/178312/905f3e5e-66ed-4007-9f2d-770f3a7ff0ae)
